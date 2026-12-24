@@ -1,6 +1,7 @@
 Food Delivery Delay Analysis
 
 Project Overview
+
 This project analyses food delivery times across different areas of Mumbai to identify late deliveries and understand delivery performance.
 
 Objectives
@@ -17,6 +18,7 @@ Tools & Technologies
 - Matplotlib
 
 Dataset
+
 The project uses 30 simulated food delivery orders from five Mumbai areas:
 - Andheri
 - Bandra
@@ -25,6 +27,7 @@ The project uses 30 simulated food delivery orders from five Mumbai areas:
 - Powai
 
 Key Findings
+
 - Total Orders: 30
 - Late Orders: 13
 - On-time Orders: 17
@@ -32,10 +35,13 @@ Key Findings
 - Average Delivery Time: 30.37 minutes
 
 Conclusion
+
 This project helps understand delivery delays and compare delivery performance across different areas. The analysis can help businesses identify areas that need improvement.
 
 Note
+
 The dataset is created for educational purposes and does not represent actual company records.
 
 Author
+
 Lalita Dodiya
